@@ -7,6 +7,7 @@ export interface RouteDef {
 
 export const ROUTES: RouteDef[] = [
   { id: 'today', label: 'Today', group: 'Overview', shortcut: '1' },
+  { id: 'rate', label: 'Rater Studio', group: 'Overview', shortcut: '0' },
   { id: 'campaigns', label: 'Campaigns', group: 'Set up', shortcut: '2' },
   { id: 'workforce', label: 'Workforce', group: 'Set up', shortcut: '3' },
   { id: 'calibration', label: 'Calibration', group: 'Set up', shortcut: '4' },

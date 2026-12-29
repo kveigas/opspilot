@@ -10,6 +10,8 @@ import { ExecutionPage } from './pages/ExecutionPage';
 import { QAPage } from './pages/QAPage';
 import { QualityPage } from './pages/QualityPage';
 import { DeliveryPage } from './pages/DeliveryPage';
+import { RaterStudioPage } from './pages/RaterStudioPage';
+import { Button } from './components/ui';
 import { CampaignProvider, useCampaigns } from './state/CampaignContext';
 import { LIVE_EVENT, type LiveSwitchDetail } from './api/demoSnapshot';
 import { ROUTES, routeFromHash } from './routes';
@@ -77,7 +79,16 @@ function Shell() {
       <Navbar activeTab={activeTab} setActiveTab={setActiveTab} onRefresh={refreshCurrentPage} onHelp={() => setHelpOpen(true)} />
 
       <main id="main-content" tabIndex={-1} className="flex-1 min-w-0 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 outline-none">
-        {activeTab === 'today' && <TodayPage key={refreshVersion} onNavigate={setActiveTab} />}
+        {activeTab === 'today' && (
+          <>
+            <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-800 bg-slate-900/70 px-5 py-3">
+              <p className="text-sm text-slate-200">Try the rater’s side: compare 13 pairs of AI answers and see how reliable your own judgement is.</p>
+              <Button size="sm" onClick={() => setActiveTab('rate')}>Open Rater Studio</Button>
+            </div>
+            <TodayPage key={refreshVersion} onNavigate={setActiveTab} />
+          </>
+        )}
+        {activeTab === 'rate' && <RaterStudioPage />}
         {activeTab === 'campaigns' && <CampaignsPage key={refreshVersion} />}
         {activeTab === 'workforce' && <WorkforcePage key={refreshVersion} />}
         {activeTab === 'calibration' && <CalibrationPage key={refreshVersion} />}

@@ -19,6 +19,7 @@ It is a **portfolio prototype running on synthetic data**. Authentication, tenan
 | Step | What OpsPilot provides |
 | --- | --- |
 | **Today** | A decision brief: the next best action, SLA reasons in plain language, a completion forecast and delivered-quality outlook. |
+| **Rater Studio** | Rate real comparisons yourself: 13 pairs of AI answers with a rubric, hidden repeats and an answer key, then a report on your accuracy, consistency, confidence and habits. Also rates your own CSV. Runs entirely in the browser and exports votes that [DataQual](https://kveigas.github.io/dataqual/) can audit. See [docs/RATER_STUDIO.md](docs/RATER_STUDIO.md). |
 | **Set up** | Campaigns (volume, quality target, QA policy), workforce skills and date-scoped capacity, calibration rounds that gate eligibility. |
 | **Allocate** | Assigns work only to annotators with every required skill, a passed calibration and capacity on the campaign's operational date. *Quality-aware routing* sends urgent/high-priority work to annotators with the strongest QA record; each allocation records why. |
 | **Execute** | A 10-state task machine that rejects invalid transitions; a per-task history view (state, sampling design, reviews, allocations, audit trail). |
@@ -56,7 +57,7 @@ Reviewing the same share of everyone's work wastes effort on proven annotators a
 5. **Quality insights**: see two annotators flagged *At risk* and fully reviewed, three *Trusted* and spot-checked, and the delivered-accuracy estimate.
 6. **Delivery**: check the gates and their evidence; repeat workdays until the campaign is ready.
 
-Press <kbd>?</kbd> anywhere for shortcuts and a glossary; <kbd>1</kbd>–<kbd>9</kbd> switch pages.
+Press <kbd>?</kbd> anywhere for shortcuts and a glossary; <kbd>0</kbd>–<kbd>9</kbd> switch pages.
 
 Synthetic ground truth: annotator accuracies are fixed per worker (0.84–0.99) and hidden from the QA engine, which must infer quality from verdicts.
 

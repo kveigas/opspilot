@@ -129,7 +129,7 @@ export const TodayPage: React.FC<TodayPageProps> = ({ onNavigate }) => {
       )}
 
       {isLoading && !cockpit ? (
-        <div className="animate-pulse rounded-xl border border-slate-800 bg-slate-900/60 p-8 text-center text-sm text-slate-300">
+        <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-8 text-center text-sm text-slate-300">
           {isBootstrapping ? 'Preparing the synthetic demo campaign…'
             : slowLoad ? 'Loading the cockpit… The demo server was idle and can take up to a minute to start.'
             : 'Loading the cockpit…'}

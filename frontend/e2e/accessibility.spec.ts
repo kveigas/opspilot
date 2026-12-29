@@ -3,6 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 
 const viewsToTest = [
   { name: 'Today', tabText: 'Today' },
+  { name: 'Rater Studio', tabText: 'Rater Studio' },
   { name: 'Campaigns', tabText: 'Campaigns' },
   { name: 'Workforce', tabText: 'Workforce' },
   { name: 'Calibration', tabText: 'Calibration' },

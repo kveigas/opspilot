@@ -106,7 +106,7 @@ export const QualityPage: React.FC<{ onNavigate?: (tab: string) => void }> = ({ 
       </Card>
 
       {loading && !report ? (
-        <div className="animate-pulse rounded-xl border border-slate-800 bg-slate-900/60 p-8 text-center text-sm text-slate-300">Loading quality evidence…</div>
+        <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-8 text-center text-sm text-slate-300">Loading quality evidence…</div>
       ) : report && (
         <>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
